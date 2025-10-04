@@ -1,0 +1,10 @@
+# Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# IDE files
+*.iml
+.idea/
+*.class
+*.log
+.DS_Store
